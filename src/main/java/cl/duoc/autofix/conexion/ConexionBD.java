@@ -9,7 +9,7 @@ import java.sql.SQLException;
  * Ninguna otra clase debe contener estos datos.
  */
 public class ConexionBD {
-
+ //
     // =====================================================================
     // EP3: completa los datos de conexión de tu laboratorio.
     //
